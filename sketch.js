@@ -4,6 +4,15 @@ world.gravity.y = 15;
 // Import the block information from the JSON file
 let blockData = await loadJSON('blockText.json');
 
+// Set the colors for BG and blocks
+let skyColor = '#38CDFF';
+
+// Original Colors (Set in JSON)
+// Matthew - "#7FC7AF"
+// Caleb - "#DAD8A7"
+// Weini - "#FF9E9D"
+// Sky - '#ABEDE4'
+
 // Load the sounds 
 let explosionSound = await loadSound('./assets/sounds/explosion.wav');
 
@@ -38,7 +47,7 @@ for (let i=0; i <= 300; i++){
 }
 
 q5.update = function () {
-	background('#91FFFF');
+	background(skyColor);
 
 	// Check if the mouse is over a block and display the longText for that block near the top of the canvas
 	for (let i = 0; i < blocks.length; i++) {
