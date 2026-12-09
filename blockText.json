@@ -1,0 +1,23 @@
+{
+  "description": "Information for the text blocks in the Manifesto",
+  "blocks": [
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#ff4400",
+        "author": "Matthew T",
+        "shortText": "play is an act of self-obliteration",
+        "longText": "play is an act of self-obliteration. It is a way to escape the confines of the self, to lose oneself in the moment, and to experience a sense of freedom and joy. In play, we can let go of our inhibitions and explore new possibilities."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#00ff44",
+        "author": "Matthew T",
+        "shortText": "play is a form of resistance",
+        "longText": "play is a form of resistance. It is a way to challenge the status quo, to question authority, and to assert our autonomy. In play, we can subvert expectations and create new narratives that defy the dominant culture."
+    }
+  ]
+}
