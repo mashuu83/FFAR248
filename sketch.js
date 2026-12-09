@@ -5,14 +5,12 @@ world.gravity.y = 15;
 let blockData = await loadJSON('blockText.json');
 
 let blocks = new Group();
-while (blocks.length < blockData.blocks.length - 1) {
-  	//Testing Line
-	console.log("Creating block " + blocks.length + " of " + blockData.blocks.length);
+for (let i = 0; i < blockData.blocks.length; i++) {
 	//The 8 is for rounded corners
-	let _block = new blocks.Sprite(random(-canvas.hw + 100, canvas.hw - 100),-canvas.hh - 100 , blockData.blocks[blocks.length].width, blockData.blocks[blocks.length].height, 8, DYNAMIC);
+	let _block = new blocks.Sprite(random(-canvas.hw + 100, canvas.hw - 100),-canvas.hh - 100 , blockData.blocks[i].width, blockData.blocks[i].height, 8, DYNAMIC);
   	_block.textSize = "10";
-	_block.text = blockData.blocks[blocks.length].shortText;
-	_block.fill = blockData.blocks[blocks.length].fill;
+	_block.text = blockData.blocks[i].shortText;
+	_block.fill = blockData.blocks[i].fill;
   	_block.rotationLock = true;
   	_block.grabbable = true;
 }
@@ -29,9 +27,6 @@ let borders = new Group();
 
 q5.update = function () {
 	background('skyblue');
-	// show the content of the blocks array in the console for debugging
-	// console.log("Block contents: " + JSON.stringify(blockData.blocks));
-	// console.log("Blocks: " + blocks.length);
 
 	// Check if the mouse is over a block and display the longText for that block near the top of the canvas
 	for (let i = 0; i < blocks.length; i++) {
@@ -43,5 +38,11 @@ q5.update = function () {
 			text(blockData.blocks[i].longText, 0, -canvas.hh + 10);
 		}
 	}
-
 }
+
+// TODO - Make block size dynamic based on the length of the shortText. The longer the shortText, the larger the block should be.
+// TODO - Make the longtext larger and add linebreaks if the text is too long to fit on one line.
+// TODO - Add entries for Matthew Blocks
+// TODO - Add sound effects when blocks collide with each other or the ground.
+// TODO - get rid of extra space after the ' character in the text entries
+// Refreshing
