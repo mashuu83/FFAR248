@@ -43,3 +43,5 @@ q5.update = function () {
 // TODO - Add entries for Matthew Blocks
 // TODO - Add sound effects when blocks collide with each other or the ground.
 // TODO - Shuffle the blocks in the JSON file so that they appear in a different order each time the program is run.
+// TODO add explosion effect on right click
+// TODO - Add a top wall very high up so blocks don't fly off the screen
