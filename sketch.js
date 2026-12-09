@@ -14,7 +14,7 @@ let skyColor = '#38CDFF';
 // Sky - '#ABEDE4'
 
 // Load the sounds 
-let explosionSound = await loadSound('./assets/sounds/explosion.wav');
+let explosionSound = await loadSound('./assets/sounds/explosion.mp3');
 
 let blocks = new Group();
 for (let i = 0; i < blockData.blocks.length; i++) {
@@ -63,7 +63,10 @@ q5.update = function () {
 	// Make the blocks explode when the right mouse button is clicked
 	if (mouseIsPressed && mouseButton == 'right') {
 		world.explodeAt(pointer, 200, 100);
-		explosionSound.play();
+		//Make sure the sound is not already playing
+		if (!explosionSound.isPlaying()){
+			explosionSound.play();
+		}
 	}	
 }
 
