@@ -19,7 +19,6 @@ for (let i = 0; i < blockData.blocks.length; i++) {
 }
 
 let borders = new Group();
-
 	borders.physics = STATIC;
 	borders.strokeWeight = 0;
 	borders.color = 'white';
@@ -27,7 +26,6 @@ let borders = new Group();
 	new borders.Sprite(0, -canvas.hh - 2000, canvas.w, 15);
 	new borders.Sprite(-canvas.hw, 0, 15, canvas.h + 2000);
 	new borders.Sprite(canvas.hw, 0, 15, canvas.h + 2000);
-
 
 q5.update = function () {
 	background('skyblue');
@@ -47,8 +45,6 @@ q5.update = function () {
 	if (mouseIsPressed && mouseButton == 'right') {
 		world.explodeAt(pointer, 200, 100);
 		explosionSound.play();
-	}
+	}	
 }
 
-// TODO - Add sound effects when blocks collide with each other or the ground.
-// TODO - Add a top wall very high up so blocks don't fly off the screen
