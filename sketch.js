@@ -4,6 +4,9 @@ world.gravity.y = 15;
 // Import the block information from the JSON file
 let blockData = await loadJSON('blockText.json');
 
+// Load the sounds 
+let explosionSound = await loadSound('./assets/sounds/explosion.wav');
+
 let blocks = new Group();
 for (let i = 0; i < blockData.blocks.length; i++) {
 	//The 8 is for rounded corners
@@ -21,6 +24,7 @@ let borders = new Group();
 	borders.strokeWeight = 0;
 	borders.color = 'white';
 	new borders.Sprite(0, canvas.hh, canvas.w, 15);
+	new borders.Sprite(0, -canvas.hh - 2000, canvas.w, 15);
 	new borders.Sprite(-canvas.hw, 0, 15, canvas.h + 2000);
 	new borders.Sprite(canvas.hw, 0, 15, canvas.h + 2000);
 
@@ -38,10 +42,13 @@ q5.update = function () {
 			text(blockData.blocks[i].longText, 0, -canvas.hh + 10);
 		}
 	}
+
+	// Make the blocks explode when the right mouse button is clicked
+	if (mouseIsPressed && mouseButton == 'right') {
+		world.explodeAt(pointer, 200, 100);
+		explosionSound.play();
+	}
 }
 
-// TODO - Add entries for Matthew Blocks
 // TODO - Add sound effects when blocks collide with each other or the ground.
-// TODO - Shuffle the blocks in the JSON file so that they appear in a different order each time the program is run.
-// TODO add explosion effect on right click
 // TODO - Add a top wall very high up so blocks don't fly off the screen
