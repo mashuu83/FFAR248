@@ -27,6 +27,30 @@ let borders = new Group();
 	new borders.Sprite(-canvas.hw, 0, 15, canvas.h + 2000);
 	new borders.Sprite(canvas.hw, 0, 15, canvas.h + 2000);
 
+// Add some little playable sprites to add variety
+let littleSprites = new Group();
+
+for (let i = 0; i < 25; i++){
+	let heartSprite = new Sprite(random(-canvas.hw + 100, canvas.hw - 100), -canvas.hh - 100, 20, 20);
+	heartSprite.img = '❤️';
+	littleSprites.push(heartSprite);
+}
+
+for (let i = 0; i < 25; i++){
+let starSprite = new Sprite(random(-canvas.hw + 100, canvas.hw - 100), -canvas.hh - 100, 20, 20);
+starSprite.img = '⭐️';
+littleSprites.push(starSprite);
+}
+
+for (let i = 0; i < 25; i++){
+let cloverSprite = new Sprite(random(-canvas.hw + 100, canvas.hw - 100), -canvas.hh - 100, 20, 20);
+cloverSprite.img = '☘️';
+littleSprites.push(cloverSprite);
+}
+
+// Make the little sprites interactable
+littleSprites.grabbable = true;
+
 q5.update = function () {
 	background('skyblue');
 
