@@ -40,9 +40,6 @@ q5.update = function () {
 	}
 }
 
-// TODO - Make block size dynamic based on the length of the shortText. The longer the shortText, the larger the block should be.
-// TODO - Make the longtext larger and add linebreaks if the text is too long to fit on one line.
 // TODO - Add entries for Matthew Blocks
 // TODO - Add sound effects when blocks collide with each other or the ground.
-// TODO - get rid of extra space after the ' character in the text entries
-// Refreshing
+// TODO - Shuffle the blocks in the JSON file so that they appear in a different order each time the program is run.
