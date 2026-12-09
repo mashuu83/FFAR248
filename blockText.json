@@ -5,7 +5,7 @@
         "type": "text",
         "width": 100,
         "height": 100,
-        "fill": "#ff4400",
+        "fill": "#7FC7AF",
         "author": "Matthew T",
         "shortText": "play is an act of self-obliteration",
         "longText": "play is an act of self-obliteration. It is a way to escape the confines of the self, to lose oneself in the moment, and to experience a sense of freedom and joy. In play, we can let go of our inhibitions and explore new possibilities."
@@ -14,10 +14,235 @@
         "type": "text",
         "width": 100,
         "height": 100,
-        "fill": "#00ff44",
+        "fill": "#7FC7AF",
         "author": "Matthew T",
         "shortText": "play is a form of resistance",
         "longText": "play is a form of resistance. It is a way to challenge the status quo, to question authority, and to assert our autonomy. In play, we can subvert expectations and create new narratives that defy the dominant culture."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#7FC7AF",
+        "author": "Weini W",
+        "shortText": "Play for joy, not profit",
+        "longText": "We believe games should be created for the joy of playing, not just for the profit of selling."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Fun over money",
+        "longText": "Games should bring us happiness instead of constantly asking us to spend money."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Players are not wallets",
+        "longText": "Players should be treated as people, not just as sources of income."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Fun should not cost extra.",
+        "longText": "Everyone deserves to enjoy a game without constantly worrying about extra costs."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Pay to play, not win",
+        "longText": "Winning should depend on our skills and effort, not how much we pay."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Reward effort, not money",
+        "longText": "We should be able to enjoy games without being pushed to buy more."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Let us play, not pay",
+        "longText": "We should be able to enjoy games without being pushed to buy more."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Games are not shopping malls",
+        "longText": "A game should feel like a place to play, not a shopping mall."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Our joy is not for sale",
+        "longText": "Our happiness should always matter more than a company’s financial success."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Let players choose",
+        "longText": "Players should have the freedom to choose whether they want to spend money."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "stop hiding fun behind paywalls",
+        "longText": "Important game content should not always be hidden behind expensive paywalls."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "respect our time",
+        "longText": "Games should respect players’ time instead of turning every moment in to profit."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Stop profiting from frustration",
+        "longText": "Developers should never create unnecessary frustration just to encourage players to pay."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Games, not advertisements",
+        "longText": "We want meaningful gaming experiences, not endless advertisements and purchase offers."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "No player left behind",
+        "longText": "No player should feel excluded because of their gender, identity, or ability to pay."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Progress should not have a price",
+        "longText": "Money should never become the only way to make progress in a game."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "stop manipulation players",
+        "longText": "We believe a great game can succeed without manipulating its players."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Escape pressure, not into it",
+        "longText": "Gaming should be an escape from everyday financial pressure, not another source of it."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Fair profit, happy players",
+        "longText": "We support developers earning money, but players’ enjoyment should never be sacrificed."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Keep playing, not paying",
+        "longText": "Games should inspire us to keep playing, not pressure us to keep paying."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Fair play for everyone",
+        "longText": "Fair play means respecting every player and including different voices in game design."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Creativity before profit",
+        "longText": "We want developers to focus on creative experiences instead of endless paid content."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Happiness over sales",
+        "longText": "A game’s success should be measured by player satisfaction, not just sales."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Memories cannot be bought",
+        "longText": "The best moments in gaming come from experiences, not from expensive purchases."
+    },
+    {
+        "type": "text",
+        "width": 100,
+        "height": 100,
+        "fill": "#FF9E9D",
+        "author": "Weini W",
+        "shortText": "Players before profit",
+        "longText": "Let us build a gaming world where players always come before profit."
     }
   ]
 }
