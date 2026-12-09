@@ -2,247 +2,472 @@
   "description": "Information for the text blocks in the Manifesto",
   "blocks": [
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#7FC7AF",
-        "author": "Matthew T",
-        "shortText": "play is an act of self-obliteration",
-        "longText": "play is an act of self-obliteration. It is a way to escape the confines of the self, to lose oneself in the moment, and to experience a sense of freedom and joy. In play, we can let go of our inhibitions and explore new possibilities."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#7FC7AF",
+      "author": "Matthew T",
+      "shortText": "Play is an act of self-obliteration",
+      "longText": "Play is an act of self-obliteration. It is a way to escape the confines of the self, to lose oneself in the moment, and to experience a sense of freedom and joy. In play, we can let go of our inhibitions and explore new possibilities."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#7FC7AF",
-        "author": "Matthew T",
-        "shortText": "play is a form of resistance",
-        "longText": "play is a form of resistance. It is a way to challenge the status quo, to question authority, and to assert our autonomy. In play, we can subvert expectations and create new narratives that defy the dominant culture."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#7FC7AF",
+      "author": "Matthew T",
+      "shortText": "Play is a form of resistance",
+      "longText": "Play is a form of resistance. It is a way to challenge the status quo, to question authority, and to assert our autonomy. In play, we can subvert expectations and create new narratives that defy the dominant culture."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#7FC7AF",
-        "author": "Weini W",
-        "shortText": "Play for joy, not profit",
-        "longText": "We believe games should be created for the joy of playing, not just for the profit of selling."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#7FC7AF",
+      "author": "Weini W",
+      "shortText": "Play for joy, not profit",
+      "longText": "We believe games should be created for the joy of playing, not just for the profit of selling."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Fun over money",
-        "longText": "Games should bring us happiness instead of constantly asking us to spend money."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Fun over money",
+      "longText": "Games should bring us happiness instead of constantly asking us to spend money."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Players are not wallets",
-        "longText": "Players should be treated as people, not just as sources of income."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Players are not wallets",
+      "longText": "Players should be treated as people, not just as sources of income."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Fun should not cost extra.",
-        "longText": "Everyone deserves to enjoy a game without constantly worrying about extra costs."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Fun should not cost extra",
+      "longText": "Everyone deserves to enjoy a game without constantly worrying about extra costs."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Pay to play, not win",
-        "longText": "Winning should depend on our skills and effort, not how much we pay."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Pay to play, not win",
+      "longText": "Winning should depend on our skills and effort, not how much we pay."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Reward effort, not money",
-        "longText": "We should be able to enjoy games without being pushed to buy more."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Reward effort, not money",
+      "longText": "We should be able to enjoy games without being pushed to buy more."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Let us play, not pay",
-        "longText": "We should be able to enjoy games without being pushed to buy more."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Let us play, not pay",
+      "longText": "We should be able to enjoy games without being pushed to buy more."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Games are not shopping malls",
-        "longText": "A game should feel like a place to play, not a shopping mall."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Games are not shopping malls",
+      "longText": "A game should feel like a place to play, not a shopping mall."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Our joy is not for sale",
-        "longText": "Our happiness should always matter more than a company’s financial success."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Our joy is not for sale",
+      "longText": "Our happiness should always matter more than a company’s financial success."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Let players choose",
-        "longText": "Players should have the freedom to choose whether they want to spend money."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Let players choose",
+      "longText": "Players should have the freedom to choose whether they want to spend money."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "stop hiding fun behind paywalls",
-        "longText": "Important game content should not always be hidden behind expensive paywalls."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Stop hiding fun behind paywalls",
+      "longText": "Important game content should not always be hidden behind expensive paywalls."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "respect our time",
-        "longText": "Games should respect players’ time instead of turning every moment in to profit."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Respect our time",
+      "longText": "Games should respect players’ time instead of turning every moment in to profit."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Stop profiting from frustration",
-        "longText": "Developers should never create unnecessary frustration just to encourage players to pay."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Stop profiting from frustration",
+      "longText": "Developers should never create unnecessary frustration just to encourage players to pay."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Games, not advertisements",
-        "longText": "We want meaningful gaming experiences, not endless advertisements and purchase offers."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Games, not advertisements",
+      "longText": "We want meaningful gaming experiences, not endless advertisements and purchase offers."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "No player left behind",
-        "longText": "No player should feel excluded because of their gender, identity, or ability to pay."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "No player left behind",
+      "longText": "No player should feel excluded because of their gender, identity, or ability to pay."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Progress should not have a price",
-        "longText": "Money should never become the only way to make progress in a game."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Progress should not have a price",
+      "longText": "Money should never become the only way to make progress in a game."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "stop manipulation players",
-        "longText": "We believe a great game can succeed without manipulating its players."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Stop manipulation players",
+      "longText": "We believe a great game can succeed without manipulating its players."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Escape pressure, not into it",
-        "longText": "Gaming should be an escape from everyday financial pressure, not another source of it."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Escape pressure, not into it",
+      "longText": "Gaming should be an escape from everyday financial pressure, not another source of it."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Fair profit, happy players",
-        "longText": "We support developers earning money, but players’ enjoyment should never be sacrificed."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Fair profit, happy players",
+      "longText": "We support developers earning money, but players’ enjoyment should never be sacrificed."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Keep playing, not paying",
-        "longText": "Games should inspire us to keep playing, not pressure us to keep paying."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Keep playing, not paying",
+      "longText": "Games should inspire us to keep playing, not pressure us to keep paying."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Fair play for everyone",
-        "longText": "Fair play means respecting every player and including different voices in game design."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Fair play for everyone",
+      "longText": "Fair play means respecting every player and including different voices in game design."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Creativity before profit",
-        "longText": "We want developers to focus on creative experiences instead of endless paid content."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Creativity before profit",
+      "longText": "We want developers to focus on creative experiences instead of endless paid content."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Happiness over sales",
-        "longText": "A game’s success should be measured by player satisfaction, not just sales."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Happiness over sales",
+      "longText": "A game’s success should be measured by player satisfaction, not just sales."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Memories cannot be bought",
-        "longText": "The best moments in gaming come from experiences, not from expensive purchases."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Memories cannot be bought",
+      "longText": "The best moments in gaming come from experiences, not from expensive purchases."
     },
     {
-        "type": "text",
-        "width": 100,
-        "height": 100,
-        "fill": "#FF9E9D",
-        "author": "Weini W",
-        "shortText": "Players before profit",
-        "longText": "Let us build a gaming world where players always come before profit."
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#FF9E9D",
+      "author": "Weini W",
+      "shortText": "Players before profit",
+      "longText": "Let us build a gaming world where players always come before profit."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Play is natural",
+      "longText": "Play is an inherent part of being human, our minds are psychologically wired for it."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Play is engaging",
+      "longText": "Works that are played are more engaging than those of other media that can only be watched from afar."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Play is active",
+      "longText": "Playing is a way for the audience to be active and participate in the work."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games are interdisciplinary",
+      "longText": "Games are interdisciplinary artworks, bringing together art from across media like music, visual design and narrative."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Playing is learning",
+      "longText": "Learning is an innate part of play, games can help the mind stretch."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games are very immersive",
+      "longText": "Because video-games bring the audience into and allow interaction with a fictional world, they provide likely the best avenue for immersion into an artwork."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Immersion increases the effect of the artwork",
+      "longText": "Due to the immersion video-games enable, they can have a very strong effect, impression or the like on the player."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Gaming is good for mental well-being",
+      "longText": "Games can bring players into a ludic state, the gameplay becomes the focus, decreasing outside stressors and bringing peace-of-mind."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Gaming is exciting",
+      "longText": "Fast-paced, difficult or otherwise exciting gameplay uniquely allows the audience of games to feel invigorated and satisfied at overcoming a challenge."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games are an avenue for social experiences",
+      "longText": "While the medium games allow the audience to interact with the work, multiplayer games allow the audience to interact amongst each other. Working together or competing results in valuable social experiences and memories."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "One’s experience with a game is special",
+      "longText": "Because one player will always play differently from another, one’s experience with a game will always be completely unique. The work is shaped by both the artist(s) and the audience."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Playing can be an art",
+      "longText": "A player will inevitably find themself expressing who they are via how they play. The playing becomes artistic in and of itself, and the audience gets to be artists!"
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games create special memories",
+      "longText": "Through interactivity, a player’s memories with a game become very intimate and special."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Playing engages the mind and body together",
+      "longText": "Video-games require both mental and physical focus, engaging the player’s mind and body."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Concentrating on games is good",
+      "longText": "The physical and mental concentration games ask for can be very fun and healthy, empowering the art. Games can even help train concentration."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games have huge variance as a medium",
+      "longText": "Video-games as an art form offer immense artistic variety through unique aesthetics and gameplay mechanics."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games can be replayed",
+      "longText": "Each time a game is played, the experience is unique. A player can return to a game and experience the art in a whole new way, deepening the connection between art and audience."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games create a deep connection between audience and art",
+      "longText": "Games enable a very special connection between the game and the player via their immersion, interactivity and uniqueness each time they are played."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Playing some games is art",
+      "longText": "Certain games (like Minecraft) that focus on creativity and building have developed into art forms themselves."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games can make a dull day fun",
+      "longText": "Games can bring fun and value into dull days."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Play is rewarding",
+      "longText": "Games as a medium uniquely allow this great personal rewarding feeling in the player."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Play is a window into our true selves",
+      "longText": "Losing yourself in a game can in some sense provide a window into one’s interior. When one is fully engaged in a game or interactive work, parts of themself disintegrates into the play, and other parts get to shine through."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games let us live fantasies",
+      "longText": "Players can partially experience their wildest fantasies through games. They can be empowered and heroic, or evil."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games allow us to safely confront our inner darkness",
+      "longText": "Being able to do evil, unlawful, or frowned upon things in the game world lets the audience confront their macabre side without causing any real harm. The fantasy and immersion of video-games provides a safe realm for these actions."
+    },
+    {
+      "type": "text",
+      "width": 170,
+      "height": 40,
+      "fill": "#DAD8A7",
+      "author": "Caleb E",
+      "shortText": "Games are an exciting new artform",
+      "longText": "As a relatively new form of media, video-games as an art form are not so constrained by tradition. It is an exciting, evolving and experimentative creative space."
     }
   ]
 }

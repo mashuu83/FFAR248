@@ -1,13 +1,20 @@
 await Canvas(1600, 900);
-world.gravity.y = 10;
+world.gravity.y = 15;
+
+// Import the block information from the JSON file
+let blockData = await loadJSON('blockText.json');
 
 let blocks = new Group();
-while (blocks.length < 75){
-  let _block = new blocks.Sprite(random(-canvas.hw + 100, canvas.hw - 100),-canvas.hh - 100 , 170, 40, 8, DYNAMIC);
-  _block.textSize = "10";
-  _block.text = "play is an act of self-obliteration";
-  _block.rotationLock = true;
-  _block.grabbable = true;
+while (blocks.length < blockData.blocks.length - 1) {
+  	//Testing Line
+	console.log("Creating block " + blocks.length + " of " + blockData.blocks.length);
+	//The 8 is for rounded corners
+	let _block = new blocks.Sprite(random(-canvas.hw + 100, canvas.hw - 100),-canvas.hh - 100 , blockData.blocks[blocks.length].width, blockData.blocks[blocks.length].height, 8, DYNAMIC);
+  	_block.textSize = "10";
+	_block.text = blockData.blocks[blocks.length].shortText;
+	_block.fill = blockData.blocks[blocks.length].fill;
+  	_block.rotationLock = true;
+  	_block.grabbable = true;
 }
 
 let borders = new Group();
@@ -22,4 +29,19 @@ let borders = new Group();
 
 q5.update = function () {
 	background('skyblue');
+	// show the content of the blocks array in the console for debugging
+	// console.log("Block contents: " + JSON.stringify(blockData.blocks));
+	// console.log("Blocks: " + blocks.length);
+
+	// Check if the mouse is over a block and display the longText for that block near the top of the canvas
+	for (let i = 0; i < blocks.length; i++) {
+		let hoverBlock = world.getSpritesAt(mouse);
+		if (hoverBlock.includes(blocks[i])) {
+			fill('black');
+			textSize(20);
+			textAlign(CENTER, TOP);
+			text(blockData.blocks[i].longText, 0, -canvas.hh + 10);
+		}
+	}
+
 }
