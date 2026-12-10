@@ -53,6 +53,8 @@ calebSprites.push(calebStar);
 
 let calebBG = await loadImage('./assets/png/background.png');
 
+let skyText = "The Power of Play";
+
 let borders = new Group();
 	borders.physics = STATIC;
 	borders.strokeWeight = 0;
@@ -74,14 +76,17 @@ q5.update = function () {
 	background(calebBG);
 
 	// Check if the mouse is over a block and display the longText for that block near the top of the canvas
+	fill('black');
+	textSize(20);
+	textAlign(CENTER, TOP);
+	text(skyText, 0, -canvas.hh + 10);
+
 	for (let i = 0; i < blocks.length; i++) {
 		let hoverBlock = world.getSpritesAt(mouse);
 		if (hoverBlock.includes(blocks[i])) {
-			fill('black');
-			textSize(20);
-			textAlign(CENTER, TOP);
-			text(blockData.blocks[i].longText, 0, -canvas.hh + 10);
+			skyText = blockData.blocks[i].longText;
 		}
+		// else skyText = "The Power of Play";
 	}
 
 	// Make the blocks explode when the right mouse button is clicked
